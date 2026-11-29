@@ -1,11 +1,11 @@
 ---
 title: "The Persona Is a Risk Surface"
-date: 2026-11-28T10:05:00-06:00
+date: 2026-11-29T07:04:00-06:00
 tags: ["ai-alignment", "governance", "agents", "mxm"]
 description: "Anthropomorphic framing is not a tone choice. Persona is a measurable internal dynamic in today's models, it drifts furthest in relational conversation, and the experiment that would settle its risk has never been run."
 hero: "/img/posts/the-persona-is-a-risk-surface/hero.png"
 hero_alt: "A robot agent facing a row of human masks, one mask lit in amber"
-draft: true
+draft: false
 ---
 
 I run a small fleet of AI agents, and I keep a house rule about them: they are lanes, not persons. Each one has a name, a defined role, assigned responsibilities, and conventions for how it communicates. None of them gets treated as a person, by me or by the systems around them. That rule began as discipline. I have come to think it is a safety property, and I want to state the reason as a claim the field can test rather than a preference I happen to hold.
