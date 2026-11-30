@@ -1,0 +1,26 @@
+{{ define "main" }}
+<article class="contact">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="6f44cf55-0771-41e4-9077-32f6d23aba90" />
+    <input type="hidden" name="from_name" value="Thinx-Tank Contact Form" />
+    <input type="hidden" name="redirect" value="https://blog.thinxai.net/thanks/" />
+    <label>Your name
+      <input type="text" name="name" autocomplete="name" required />
+    </label>
+    <label>Your email
+      <input type="email" name="email" autocomplete="email" required />
+    </label>
+    <label>Subject
+      <input type="text" name="subject" required />
+    </label>
+    <label>Message
+      <textarea name="message" rows="7" required></textarea>
+    </label>
+    <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+    <button type="submit">Send message</button>
+    <p class="contact-note">The form sends through Web3Forms, a form-to-email service; your message is delivered to JD's inbox. Nothing else is done with it here.</p>
+  </form>
+</article>
+{{ end }}
