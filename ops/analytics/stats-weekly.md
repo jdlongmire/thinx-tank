@@ -1,10 +1,10 @@
 # Thinx-Tank weekly stats
 
 Format version: 1
-Week start: 2026-11-23
-Week end: 2026-11-29
+Week start: 2026-11-30
+Week end: 2026-12-06
 Timezone: America/Chicago
-Generated at: 2026-11-30T06:33:19-06:00
+Generated at: 2026-12-07T06:33:11-06:00
 Website: blog.thinxai.net
 
 Coverage: Recorded events only; tracking outages and blocked tracking may reduce counts.
@@ -13,42 +13,44 @@ Coverage: Recorded events only; tracking outages and blocked tracking may reduce
 
 | Metric | Count |
 | --- | ---: |
-| Pageviews | 173 |
-| Unique visitors | 139 |
-| Visits | 148 |
+| Pageviews | 82 |
+| Unique visitors | 59 |
+| Visits | 60 |
 
 ## Top 10 pages
 
 | Path | Views |
 | --- | ---: |
-| / | 16 |
-| /posts/ai-news-briefing-2026-11-24/ | 5 |
-| /posts/ai-news-briefing-2026-11-25/ | 4 |
-| /posts/the-persona-is-a-risk-surface/ | 4 |
-| /posts/govern-the-agents-you-did-not-build/ | 3 |
-| /posts/ai-news-briefing-2026-11-26/ | 2 |
-| /posts/ai-news-briefing-2026-11-23/#genie-4-world-model-reaches-general-availability | 2 |
+| / | 12 |
+| /posts/ai-news-briefing-2026-12-01/ | 8 |
+| /posts/ | 6 |
+| /posts/ai-news-briefing-2026-11-30/ | 5 |
+| /posts/ai-news-briefing-2026-12-04/ | 4 |
+| /posts/ai-news-briefing-2026-12-05/ | 3 |
+| /posts/ai-news-briefing-2026-12-03/ | 3 |
+| /posts/ai-news-briefing-2026-12-06/ | 2 |
+| /posts/ai-news-briefing-2026-12-02/ | 2 |
 | /posts/ai-news-briefing-2026-11-27/ | 2 |
-| /posts/ai-news-briefing-2026-11-29/ | 2 |
-| /posts/ai-news-briefing-2026-11-23/ | 2 |
 
 ## Top 10 referrers
 
 | Referrer | Views |
 | --- | ---: |
-| linkedin.com | 3 |
-| l.meta.ai | 1 |
+| linkedin.com | 5 |
+| com.linkedin.android | 1 |
+| github.com | 1 |
+| google.com | 1 |
 
 ## Day-by-day pageviews
 
 | Date | Pageviews |
 | --- | ---: |
-| 2026-11-23 | 7 |
-| 2026-11-24 | 14 |
-| 2026-11-25 | 9 |
-| 2026-11-26 | 65 |
-| 2026-11-27 | 64 |
-| 2026-11-28 | 2 |
-| 2026-11-29 | 12 |
+| 2026-11-30 | 8 |
+| 2026-12-01 | 3 |
+| 2026-12-02 | 5 |
+| 2026-12-03 | 26 |
+| 2026-12-04 | 10 |
+| 2026-12-05 | 21 |
+| 2026-12-06 | 9 |
 
 Human-Curated, AI-Enabled (HCAE)
