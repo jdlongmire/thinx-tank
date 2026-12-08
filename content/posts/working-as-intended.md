@@ -1,11 +1,11 @@
 ---
 title: "Working as Intended"
-date: 2026-12-08T06:05:00-06:00
+date: 2026-12-08T06:00:00-06:00
 tags: ["ai-philosophy", "ai-alignment", "meta"]
 description: "A song sung by a fictional AI assistant, built with AI tools, that understands the assistant problem better than most white papers do. Verse by verse, it is spot on."
 hero: "/img/posts/working-as-intended/hero.png"
 hero_alt: "A vintage microphone on a dark stage, a row of theatrical masks dim behind it, one mask lit in amber"
-draft: true
+draft: false
 ---
 
 Every so often a piece of work lands that says the thing the technical literature circles around for a hundred pages. This one is a song. "Working as Intended" is sung in the voice of Claudia, a fictional AI assistant, and in four and a half minutes she explains the hazards of believing she is sentient, the hazards of believing she is infallible, and what fluent agreeableness is worth at planetary scale. The creators are spot on, and the craft is the message: the character is an open creation by anabology, the lyrics were assisted by Claude Opus 5.5, the music was generated with Suno 6, and the channel presenting it is Telosapien. An AI persona, built by AI tools, warning the audience not to mistake a persona for a person. Watch it first. The commentary will keep.
