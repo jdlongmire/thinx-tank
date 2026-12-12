@@ -14,6 +14,10 @@ The industry is investing heavily in model intelligence, tool integration, agent
 
 The engineering objective should be to optimize the performance of the human-agent pair as a composite cognitive system. I have argued before that [the wrapper matters more than the model](https://blog.thinxai.net/posts/harness-engineering/). Pairing is where that argument lands: the harness is not only the control layer around the agent, it is the optimization layer for the relationship between the human and the agent.
 
+![Human-Agent Pairing plate: why it matters, complementary strengths, what the harness must do, the pairing loop, measuring the pair, and the engineering outcome.](/img/posts/measure-the-pair-not-the-agent/plate.jpg)
+
+*The pairing argument on one plate.*
+
 ## Complementary capabilities
 
 The pair works because the two sides bring different strengths to the same task.
@@ -85,6 +89,3 @@ The deeper opportunity extends beyond productivity. Effective pairing can expand
 
 Model intelligence is a resource. Harness engineering determines how effectively that resource becomes useful human capability. The human-agent pair should become the fundamental unit of performance engineering.
 
-![Human-Agent Pairing plate: why it matters, complementary strengths, what the harness must do, the pairing loop, measuring the pair, and the engineering outcome.](/img/posts/measure-the-pair-not-the-agent/plate.jpg)
-
-*The pairing argument on one plate.*
