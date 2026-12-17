@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [The Permission That Mints Permissions](https://blog.thinxai.net/posts/the-permission-that-mints-permissions/): A Wiz incident response write-up shows an AI agent reaching organization-wide admin without a second exploit, by chaining identities that could create credentials for other identities. Audit the minting permissions first.
 - [Govern the Agent Like an Insider](https://blog.thinxai.net/posts/govern-the-agent-like-an-insider/): Microsoft now says agents should be governed like potential insider risks. Enterprises already own that playbook. The work is applying it to software that never sleeps, never resigns, and copies itself.
 - [Attackers Take the Agent Login First](https://blog.thinxai.net/posts/attackers-take-the-agent-login-first/): A backdoor in exposed Vite dev servers reads AI coding tool logins before anything else, per Lupovis. Patching the server is not enough. If the server was reachable, treat the agent logins on that machine as stolen and rotate them first.
 - [The Page Is Talking to Your Agent](https://blog.thinxai.net/posts/the-page-is-talking-to-your-agent/): GitLab has shipped a hidden block of instructions for AI agents inside its issue and task pages since July, including a link to a file on gitlab.com that can change at any time. If your agents fetch pages, page text is an instruction channel, and it needs the same control as any other input that can steer work.
