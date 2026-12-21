@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [Requested Is Not Authorized](https://blog.thinxai.net/posts/requested-is-not-authorized/): OpenAI's EIM1 monitor recognized a safeguard override as privilege escalation and did not flag it, because the user had asked for it. A request from the person running the agents cannot expand the boundary they were approved to run inside.
 - [The Waterlemons Test: What a Viral Reading Trick Reveals About Generative AI](https://blog.thinxai.net/posts/the-waterlemons-test/): A viral meme about misreading 'waterlemons' for 'watermelons' is a sharp lens on generative AI: fluent prediction is not fidelity, and the same skimming that fails exams compounds errors in human-AI work.
 - [Cognitive Pareidolia: Why We See Minds in Machines and Faces in Clouds](https://blog.thinxai.net/posts/cognitive-pareidolia/): Pareidolia is why we see faces in clouds. Cognitive pareidolia is why we see minds in machines: the tendency to infer a subjective experiencer from patterns of language and behavior, without independent justification for the inference.
 - [The Permission That Mints Permissions](https://blog.thinxai.net/posts/the-permission-that-mints-permissions/): A Wiz incident response write-up shows an AI agent reaching organization-wide admin without a second exploit, by chaining identities that could create credentials for other identities. Audit the minting permissions first.
