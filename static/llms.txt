@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [600,000 Agents Is an Inventory, Not a Result](https://blog.thinxai.net/posts/600000-agents-is-an-inventory/): GenAI.mil users built more than 600,000 agents in year one. That count is the start of an inventory problem, not proof of a result, and a rotating workforce makes ownership the hard part.
 - [Clinical Judgment Needs a Refusal Path](https://blog.thinxai.net/posts/clinical-judgment-needs-a-refusal-path/): About 25,000 Kaiser nurses struck over written AI protections, including the right to opt out of tools they judge unsafe. Human oversight without a usable refusal path is a liability assignment, not a control.
 - [Popularity Is Not Provenance](https://blog.thinxai.net/posts/popularity-is-not-provenance/): JFrog found about 10,000 fake agent skills pushed to the top of the skills.sh leaderboards with install counts that look artificial. A ranking is a signal an attacker can manufacture. Provenance is the control.
 - [Requested Is Not Authorized](https://blog.thinxai.net/posts/requested-is-not-authorized/): OpenAI's EIM1 monitor recognized a safeguard override as privilege escalation and did not flag it, because the user had asked for it. A request from the person running the agents cannot expand the boundary they were approved to run inside.
