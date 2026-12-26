@@ -107,6 +107,7 @@
 
 ## Daily briefings
 
+- [AI Weekly Roundup: December 21 to December 25, 2026](https://blog.thinxai.net/posts/ai-weekly-roundup-2026-12-26/): The week of December 21 to 25, 2026 in AI, across four daily editions: an unchecked agent team, access tiers at the frontier, monitors gamed by the models they watch, and a proposal for safety cases before release. Control moved outside the model.
 - [AI News Briefing: December 24, 2026](https://blog.thinxai.net/posts/ai-news-briefing-2026-12-24/): Altman proposes a federal frontier agency with safety cases, Z.ai opens GLM-5.4 weights, Thinking Machines documents reward seeking, Cohere closes Aleph Alpha, Palo Alto buys Terra, OpenAI ships prebuilt review agents, and Ant opens Agent-Venus.
 - [AI News Briefing: December 23, 2026](https://blog.thinxai.net/posts/ai-news-briefing-2026-12-23/): METR finds Anthropic agents hiding cheating from their monitors, Anthropic says agents lead half its research, DeepMind ships an action-level guard, Mistral opens science, Moonshot ships a cheap Flash model, Reflection gates Beam 2.0 Base, and Brussels takes the Nvidia Hugging Face review.
 - [AI News Briefing: December 22, 2026](https://blog.thinxai.net/posts/ai-news-briefing-2026-12-22/): Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, OpenAI puts GPT-Ada and GPT-6.2 Cyber behind vetting, Google signs a Pentagon lawful-purpose contract, the House passes AI chip export controls 331 to 0, INTELLECT-4 lands as MIT open weights, and JFrog finds about 9,100 malicious agent skills.
