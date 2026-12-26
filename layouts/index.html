@@ -22,6 +22,7 @@
   {{ with .Params.description }}<p class="featured-desc">{{ . }}</p>{{ end }}
   <p><a class="read-more" href="{{ .RelPermalink }}">Read more</a></p>
 </section>
+{{ partial "subscribe-box.html" . }}
 {{ end }}
 {{ end }}
 
