@@ -1,10 +1,10 @@
 # Thinx-Tank weekly stats
 
 Format version: 1
-Week start: 2026-12-14
-Week end: 2026-12-20
+Week start: 2026-12-21
+Week end: 2026-12-27
 Timezone: America/Chicago
-Generated at: 2026-12-21T06:33:20-06:00
+Generated at: 2026-12-28T06:33:19-06:00
 Website: blog.thinxai.net
 
 Coverage: Recorded events only; tracking outages and blocked tracking may reduce counts.
@@ -13,49 +13,45 @@ Coverage: Recorded events only; tracking outages and blocked tracking may reduce
 
 | Metric | Count |
 | --- | ---: |
-| Pageviews | 285 |
-| Unique visitors | 229 |
-| Visits | 246 |
+| Pageviews | 412 |
+| Unique visitors | 368 |
+| Visits | 387 |
 
 ## Top 10 pages
 
 | Path | Views |
 | --- | ---: |
-| / | 110 |
-| /posts/ai-news-briefing-2026-12-17/ | 28 |
-| /posts/ai-news-briefing-2026-12-16/ | 20 |
-| /posts/ai-news-briefing-2026-12-15/ | 16 |
-| /posts/ai-weekly-roundup-2026-12-12/ | 7 |
-| /posts/ai-will-always-depend-on-human-excellence/ | 5 |
-| /posts/attackers-take-the-agent-login-first/ | 4 |
-| /posts/govern-the-agent-like-an-insider/ | 3 |
-| /posts/the-page-is-talking-to-your-agent/ | 3 |
-| /posts/ai-news-briefing-2026-12-01/ | 3 |
+| /posts/ai-news-briefing-2026-12-21/ | 213 |
+| / | 76 |
+| /posts/ai-news-briefing-2026-12-22/ | 19 |
+| /posts/ai-weekly-roundup-2026-12-19/ | 10 |
+| /posts/ai-news-briefing-2026-12-16/ | 7 |
+| /posts/ai-news-briefing-2026-12-24/ | 4 |
+| /posts/600000-agents-is-an-inventory/ | 4 |
+| /posts/ai-news-briefing-2026-12-23/ | 3 |
+| /posts/ai-news-briefing-2026-12-17/ | 3 |
+| /posts/600000-agents-is-an-inventory/#what-the-registry-has-to-hold | 2 |
 
 ## Top 10 referrers
 
 | Referrer | Views |
 | --- | ---: |
-| linkedin.com | 9 |
-| m.facebook.com | 6 |
-| facebook.com | 4 |
-| google.com | 3 |
-| com.google.android.gm | 2 |
-| mail.google.com | 2 |
-| com.linkedin.android | 1 |
+| google.com | 4 |
+| facebook.com | 2 |
+| linkedin.com | 1 |
+| m.facebook.com | 1 |
 | sifuyik.substack.com | 1 |
-| lm.facebook.com | 1 |
 
 ## Day-by-day pageviews
 
 | Date | Pageviews |
 | --- | ---: |
-| 2026-12-14 | 50 |
-| 2026-12-15 | 56 |
-| 2026-12-16 | 45 |
-| 2026-12-17 | 76 |
-| 2026-12-18 | 24 |
-| 2026-12-19 | 13 |
-| 2026-12-20 | 21 |
+| 2026-12-21 | 194 |
+| 2026-12-22 | 84 |
+| 2026-12-23 | 35 |
+| 2026-12-24 | 37 |
+| 2026-12-25 | 18 |
+| 2026-12-26 | 21 |
+| 2026-12-27 | 23 |
 
 Human-Curated, AI-Enabled (HCAE)
