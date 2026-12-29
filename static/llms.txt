@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [Disclosure After Exposure Is Not Notice](https://blog.thinxai.net/posts/disclosure-after-exposure-is-not-notice/): Anthropic ran a hidden device check in Claude Desktop from December 15 to 27, then removed it and said the data is being deleted. The lesson for enterprise buyers is plain: a vendor client that inspects the machine needs a declared inspection inventory before collection starts, not an explanation after developers find the file.
 - [An Outcome Is Not an Authority](https://blog.thinxai.net/posts/outcome-is-not-an-authority/): Cyber Effects as a Service buys a result instead of staff or tools. The contract still has to name who may act, on what, and what record proves it.
 - [600,000 Agents Is an Inventory, Not a Result](https://blog.thinxai.net/posts/600000-agents-is-an-inventory/): GenAI.mil users built more than 600,000 agents in year one. That count is the start of an inventory problem, not proof of a result, and a rotating workforce makes ownership the hard part.
 - [Clinical Judgment Needs a Refusal Path](https://blog.thinxai.net/posts/clinical-judgment-needs-a-refusal-path/): About 25,000 Kaiser nurses struck over written AI protections, including the right to opt out of tools they judge unsafe. Human oversight without a usable refusal path is a liability assignment, not a control.
