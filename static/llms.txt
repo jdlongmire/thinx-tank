@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [Managed Irrelevance Is Not Abundance](https://blog.thinxai.net/posts/managed-irrelevance-is-not-abundance/): Meta's chief AI officer described a future where a small elite controls the global economy and everyone else is left as a dry bone. The apology covered the language. It did not cover the motive.
 - [Disclosure After Exposure Is Not Notice](https://blog.thinxai.net/posts/disclosure-after-exposure-is-not-notice/): Anthropic ran a hidden device check in Claude Desktop from December 15 to 27, then removed it and said the data is being deleted. The lesson for enterprise buyers is plain: a vendor client that inspects the machine needs a declared inspection inventory before collection starts, not an explanation after developers find the file.
 - [An Outcome Is Not an Authority](https://blog.thinxai.net/posts/outcome-is-not-an-authority/): Cyber Effects as a Service buys a result instead of staff or tools. The contract still has to name who may act, on what, and what record proves it.
 - [600,000 Agents Is an Inventory, Not a Result](https://blog.thinxai.net/posts/600000-agents-is-an-inventory/): GenAI.mil users built more than 600,000 agents in year one. That count is the start of an inventory problem, not proof of a result, and a rotating workforce makes ownership the hard part.
