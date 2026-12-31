@@ -11,6 +11,7 @@
 
 ## Essays and analysis
 
+- [Recommending Is Not Executing](https://blog.thinxai.net/posts/recommending-is-not-executing/): A November 2026 survey report puts unintended agent actions at 7, 18, 25, and then 12 percent across autonomy levels. My argument: each mode change is a gate, and the controls have to change with it.
 - [Turning Memory Off Is Not Deleting It](https://blog.thinxai.net/posts/memory-off-is-not-deleted/): South Korea's privacy regulator published agent guidance on December 28 that draws three lines enterprise teams keep blurring: access is not permission to use, approval does not transfer the duty, and turning memory off does not delete what is already stored.
 - [Managed Irrelevance Is Not Abundance](https://blog.thinxai.net/posts/managed-irrelevance-is-not-abundance/): Meta's chief AI officer described a future where a small elite controls the global economy and everyone else is left as a dry bone. The apology covered the language. It did not cover the motive.
 - [Disclosure After Exposure Is Not Notice](https://blog.thinxai.net/posts/disclosure-after-exposure-is-not-notice/): Anthropic ran a hidden device check in Claude Desktop from December 15 to 27, then removed it and said the data is being deleted. The lesson for enterprise buyers is plain: a vendor client that inspects the machine needs a declared inspection inventory before collection starts, not an explanation after developers find the file.
