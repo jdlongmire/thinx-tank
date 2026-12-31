@@ -1,0 +1,45 @@
+---
+title: "Recommending Is Not Executing"
+date: 2026-12-31T07:30:25-06:00
+draft: false
+tags: ["agents", "governance", "oversight", "operations"]
+description: "A November 2026 survey report puts unintended agent actions at 7, 18, 25, and then 12 percent across autonomy levels. My argument: each mode change is a gate, and the controls have to change with it."
+hero: "img/posts/recommending-is-not-executing/hero.png"
+hero_alt: "Recommending is not executing: organizations reporting unintended agent actions at 7, 18, 25, and 12 percent across four autonomy levels."
+---
+
+Most agent programs describe autonomy as a dial. Turn it up a little, watch what happens, turn it up again. My argument in this post is that the dial picture misleads: recommending, executing, and planning are different modes, and moving between them should be treated as a gate. A survey announced December 30 gives that argument something concrete to work with, and one number that complicates it in a useful way.
+
+The source is [Progress Software's State of AI Engineering 2026 report](https://www.telerik.com/docs/default-source/documents/state-of-ai-engineering-in-2026.pdf), produced with SlashData and announced in a [December 30 release](https://www.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html). The survey covered 862 software professionals directly involved in AI engineering, fielded in the third quarter of 2026. Adoption and Integration ranked highest among the dimensions measured. Governance and Control ranked lowest. That ordering will surprise nobody who has watched a pilot become a production system by accretion. The sharper finding sits underneath it.
+
+These figures are the share of organizations reporting that an agent took an unintended action in the past 12 months, grouped by the highest autonomy level they permit. Where agents only suggest or recommend, the figure is 7 percent. Where agents execute within defined limits, it is 18 percent. Where agents plan and execute objectives, it is 25 percent. Then it falls: at the highest level, where agents pursue objectives with little guidance, the figure is 12 percent.
+
+Hold all four numbers at once, because the fourth one disciplines the other three. The report offers two explanations it cannot separate. Those organizations may deploy more carefully. Or they may detect fewer incidents because they run fewer controls: average agent controls fall back at that level after jumping once agents are allowed to execute. A low reported rate can mean safer operation or weaker detection, and this survey cannot tell you which. It is also a one-time comparison of different organizations, not a study of any organization promoting an agent, and the percentages are not a per-run failure rate. Differences in exposure and detection could contribute throughout.
+
+That should change how a promotion gets approved.
+
+A recommending agent can be wrong in ways that cost review time. A person reads the suggestion, rejects it, and the system of record never moves. The controls that matter most at that stage are about quality and provenance: what data the agent saw, whether the recommendation can be traced, and whether a reviewer can tell a confident answer from a grounded one.
+
+An executing agent changes state. It writes the record, sends the message, opens the ticket, moves the money, changes the configuration. A wrong recommendation is an opinion. A wrong execution is an event, and somebody has to find it, reverse it if reversal is possible, and explain it if it is not. The control set has to move with that difference: a named identity for the agent, permission scoped to the actions it may take, logging that captures request and response, and a tested way to stop it and undo its work. None of that is a stronger version of review. It is a different kind of control, aimed at a different failure.
+
+A planning and executing agent adds a third problem. Now the agent chooses the sequence, not just the step. Each individual action can sit inside its limits while the combination goes somewhere nobody approved. That is where budgets, stop conditions, escalation paths, and outcome reconciliation earn their keep. I made the per-action version of this point in [Autonomy Is Earned Per Action, Not Granted Per Agent](https://blog.thinxai.net/posts/autonomy-is-earned-per-action/). The program-level version is my conclusion, not the survey's: the move from one mode to the next is itself a decision that needs evidence, not a configuration change a team makes on a Friday. The 12 percent figure is exactly why. If you cannot tell careful deployment from weak detection in your own numbers, you do not yet have the evidence to open the next gate.
+
+A second finding may help explain why the gate gets skipped. Six of the eight production safeguards Progress measured are used by a minority of organizations. The named examples include output filtering, model traceability, request and response logging, documented escalation procedures, and a named owner for each AI capability. On the separate list of agent controls, 54 percent of organizations require human approval for critical agent actions, making approval the most common agent control. Progress also reports that human approval had the weakest association with overall AI engineering maturity among the controls measured.
+
+Association is not causation, and a maturity index is the vendor's own construction, with safeguards and agent controls among its inputs, so some association is built in. Hold those limits and a narrower point still stands: approval is common, and by itself it does not mark a mature program. I argued in [Approval Is Not a Control](https://blog.thinxai.net/posts/approval-is-not-a-control/) that a reviewer who cannot catch the error in the time allowed is a signature, not a safeguard. The survey pattern fits that argument from the other side: more mature organizations appear to supplement manual review with built-in safeguards. Progress says shared infrastructure, reusable integrations, and operational safeguards showed stronger links to maturity than training programs or access to paid AI tools. Training matters. It just does not substitute for a logging path and an escalation procedure that exist before the incident.
+
+The maturity distribution puts a ceiling on how much comfort to take from any of this. Fifty-six percent of organizations in the survey fall in the Builder category, with repeatable practices for building and deploying AI. Sixteen percent reached the Operator stage, where AI is systematically engineered and managed in production. Fewer than 1 percent qualified as AI-Native. Read plainly, most organizations are still building the thing. Fewer are operating it as a managed production system. That does not mean executing agents run without controls: organizations whose agents execute within limits report more agent controls on average (3.26) than those whose agents recommend for approval (2.10). It suggests many programs are setting agent autonomy before systematic production operation is in place, which is when, in my view, a written gate matters most.
+
+Here is the practical test I would apply before any agent changes mode.
+
+First, name the mode change in writing. Recommend to execute, or execute to plan and execute. If the change cannot be stated that plainly, it is probably happening by drift.
+
+Second, list what state the agent can now change that it could not change before, and who owns each of those changes when one goes wrong. A named owner for each AI capability was one of the minority safeguards in the survey; extending that ownership discipline to each executing agent is my prescription. An executing agent without a named owner is an unowned production system.
+
+Third, show the record. Pick a completed run and reconstruct it from logs alone: identity, inputs, actions taken, outputs, and final state. If reconstruction needs the agent's own summary, the record is not independent enough for an executing system.
+
+Fourth, show the stop and the undo. Stop the agent mid-task in a test, revoke its access, and reverse a completed action. Time each one. A control that has never been exercised is a hypothesis.
+
+Fifth, set the condition that sends the agent back a mode. An unintended action rate, a failed reconciliation, a change in model or tools or data. Demotion decided in advance is governance. Demotion improvised after an incident is politics.
+
+None of this argues against execution. Agents that only recommend leave most of the value on the table, and everybody in this field knows it. The argument is about the gate. Recommending, executing, and planning are three different risk classes wearing one product name. Treat the move between them as the change event it is, with evidence attached, and the autonomy dial stops being a metaphor. It becomes a set of doors, each with its own lock, and you can say who holds the keys.
